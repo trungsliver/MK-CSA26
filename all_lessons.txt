@@ -1,2 +1,3 @@
 Lesson 1:
 Lesson 2: https://colab.research.google.com/drive/1mWvY6Hn4PpW3QRFY46u_36vlfQ0Bb9Ef?usp=sharing
+Lesson 3: https://colab.research.google.com/drive/185HL5ZgOcm8bsno5mmxz9bnksrRS84V5?usp=sharing
